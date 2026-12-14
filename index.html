@@ -401,6 +401,8 @@
   </section>
 
   <!-- ===== QUALITY COMMITMENT ===== -->
+   
+  <!-- ===== QUALITY COMMITMENT ===== -->
   <section class="section section-quality" id="quality">
     <div class="container-custom">
       <div class="section-header text-center">
@@ -408,7 +410,9 @@
         <h2 class="section-title">Our Promise of <span class="text-cyan">Quality</span></h2>
         <p class="section-subtitle">Every bottle is tested, verified and certified before it reaches you.</p>
       </div>
-      <div class="row g-4">
+
+      <!-- DESKTOP: 3-Column Horizontal Grid (Visible on PC, Hidden on mobile) -->
+      <div class="row g-4 quality-desktop-view">
         <div class="col-md-4">
           <div class="quality-card">
             <div class="quality-number">01</div>
@@ -431,9 +435,54 @@
           </div>
         </div>
       </div>
+
+      <!-- MOBILE: Horizontal Carousel (Hidden on PC, Visible on mobile) -->
+      <div id="qualityCarouselMobile" class="carousel slide quality-mobile-view" data-bs-ride="carousel" data-bs-interval="4000">
+        
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="quality-card">
+              <div class="quality-number">01</div>
+              <h4>Rigorous Testing</h4>
+              <p>Multi-point quality checks at every stage of production ensure consistent purity and safety.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="quality-card">
+              <div class="quality-number">02</div>
+              <h4>Hygiene Standards</h4>
+              <p>Strict hygiene protocols govern our facility, equipment and personnel at all times.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="quality-card">
+              <div class="quality-number">03</div>
+              <h4>Compliance</h4>
+              <p>We adhere to national and international water quality standards and regulations.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Arrows -->
+        <button class="carousel-control-prev quality-arrow" type="button" data-bs-target="#qualityCarouselMobile" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next quality-arrow" type="button" data-bs-target="#qualityCarouselMobile" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+
+        <!-- Dots Indicator -->
+        <div class="carousel-indicators quality-dots">
+          <button type="button" data-bs-target="#qualityCarouselMobile" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#qualityCarouselMobile" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#qualityCarouselMobile" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+      </div>
     </div>
   </section>
-
   <!-- ===== DISTRIBUTION ===== -->
   <section class="section section-distribution bg-light-alt" id="distribution">
     <div class="container-custom">
@@ -460,52 +509,93 @@
   </section>
 
   <!-- ===== TESTIMONIALS ===== -->
+    <!-- ===== TESTIMONIALS ===== -->
   <section class="section section-testimonials" id="testimonials">
     <div class="container-custom">
       <div class="section-header text-center">
         <div class="section-badge mx-auto"><i class="fas fa-quote-left me-2"></i> Testimonials</div>
         <h2 class="section-title">What Our <span class="text-cyan">Clients</span> Say</h2>
+        <p class="section-subtitle">Trusted by hundreds of businesses and families for pure, reliable hydration.</p>
       </div>
-      <div class="row g-4">
-        <div class="col-md-4">
-          <div class="testimonial-card">
-            <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-            <p class="testimonial-text">"AMS WATER has been our trusted supplier for over 3 years. The quality is consistent and delivery is always on time."</p>
-            <div class="testimonial-author">
-              <div class="author-avatar"><i class="fas fa-user"></i></div>
-              <div>
-                <h5>John M.</h5>
-                <span>Office Manager</span>
+
+      <!-- Auto-sliding Carousel -->
+      <div id="testimonialCarousel" class="carousel slide testimonial-carousel" data-bs-ride="carousel" data-bs-interval="4500">
+        
+        <div class="carousel-inner">
+          
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="testimonial-card-premium">
+              <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+              <p class="testimonial-text">"AMS WATER has been our trusted supplier for over 3 years. The quality is consistently pure, and the delivery is always punctual. Highly professional service!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><i class="fas fa-user-tie"></i></div>
+                <div>
+                  <h5>John M.</h5>
+                  <span>Office Manager</span>
+                  <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
-        </div>
-        <div class="col-md-4">
-          <div class="testimonial-card">
-            <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-            <p class="testimonial-text">"Clean, refreshing water at a fair price. The 5L bottles are perfect for our family. Highly recommended!"</p>
-            <div class="testimonial-author">
-              <div class="author-avatar"><i class="fas fa-user"></i></div>
-              <div>
-                <h5>Sarah K.</h5>
-                <span>Home Customer</span>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="testimonial-card-premium">
+              <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+              <p class="testimonial-text">"Clean, refreshing water at a fair price. The 5L bottles are perfect for our family. The delivery team is always polite, careful, and on time."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><i class="fas fa-user"></i></div>
+                <div>
+                  <h5>Sarah K.</h5>
+                  <span>Home Customer</span>
+                  <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
-        </div>
-        <div class="col-md-4">
-          <div class="testimonial-card">
-            <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-            <p class="testimonial-text">"Professional service from start to finish. The bulk supply agreement works perfectly for our restaurant chain."</p>
-            <div class="testimonial-author">
-              <div class="author-avatar"><i class="fas fa-user"></i></div>
-              <div>
-                <h5>David R.</h5>
-                <span>Restaurant Owner</span>
+
+          <!-- Slide 3 -->
+          <div class="carousel-item">
+            <div class="testimonial-card-premium">
+              <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+              <p class="testimonial-text">"Professional service from start to finish. The bulk supply agreement works perfectly for our restaurant chain. Simply the best water in the city!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><i class="fas fa-user-chef"></i></div>
+                <div>
+                  <h5>David R.</h5>
+                  <span>Restaurant Owner</span>
+                  <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
+
         </div>
+
+        <!-- Sleek Custom Controls -->
+        <div class="carousel-controls">
+          <button class="carousel-btn prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev" aria-label="Previous">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          
+          <div class="carousel-indicators-custom">
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+          
+          <button class="carousel-btn next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next" aria-label="Next">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+
       </div>
     </div>
   </section>

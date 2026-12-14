@@ -134,3 +134,32 @@
 @media (min-width: 1400px) {
   .container-custom { max-width: 1320px; }
 }
+
+/* ============================================
+   MOBILE LOGO SIZE REDUCTION (Phones Only)
+   ============================================ */
+@media (max-width: 576px) {
+  
+  /* 1. Shrink the white wrapper box */
+  .navbar-brand {
+    padding: 4px 10px 4px 6px !important;
+    gap: 6px !important; /* Less space between the cyan bar and text */
+  }
+
+  /* 2. Force the logo image to be much smaller */
+  .navbar-brand img {
+    height: 32px !important; /* Perfect size for mobile screens */
+    width: auto !important;
+  }
+
+  /* 3. Scale down the decorative cyan bar */
+  .navbar-brand::before {
+    height: 22px !important;
+    width: 3px !important;
+  }
+
+  /* 4. Scale down the "AMS WATER" text so it fits nicely */
+  .navbar-brand::after {
+    font-size: 0.8rem !important;
+  }
+}
