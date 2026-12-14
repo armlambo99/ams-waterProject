@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AMS WATER — Pure. Safe. Refreshing.</title>
+  <meta name="description" content="AMS WATER — Professional water production, bottling and distribution. Delivering quality water through careful handling and reliable distribution.">
+  <meta name="keywords" content="AMS WATER, bottled water, water production, water distribution, pure water, drinking water">
+  <meta property="og:title" content="AMS WATER — Pure. Safe. Refreshing.">
+  <meta property="og:description" content="Professional water production, bottling and distribution.">
+  <meta property="og:type" content="website">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">  
+
+  <!-- 1. Resource hints for faster loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="//cdn.jsdelivr.net">
+  <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+  
+<link rel="icon" type="image/png" href="Images/logo.png">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+    html, body { 
+      margin: 0; 
+      background-color: #ffffff !important; /* ✅ WHITE background as requested */
+    }
+    #ams-loader {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background: linear-gradient(135deg, #0a1628 0%, #0d2b4e 100%); /* Your dark blue loader */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.6s ease, visibility 0.6s ease;
+    }
+    #ams-loader.is-hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .loader-content { 
+      text-align: center; 
+      color: #ffffff; 
+      font-family: 'Montserrat', sans-serif; 
+    }
+    .water-spinner { 
+      position: relative; 
+      width: 60px; 
+      height: 60px; 
+      margin: 0 auto 20px; 
+    }
+    .ripple { 
+      position: absolute; 
+      inset: 0; 
+      border: 2px solid #00c8e8; 
+      border-radius: 50%; 
+      animation: rippleAnim 1.5s infinite cubic-bezier(0.25, 0.8, 0.25, 1); 
+    }
+    .ripple-2 { animation-delay: 0.3s; }
+    .ripple-3 { animation-delay: 0.6s; }
+    @keyframes rippleAnim { 
+      0% { transform: scale(0.3); opacity: 1; } 
+      100% { transform: scale(1.5); opacity: 0; } 
+    }
+    .spinner-icon { 
+      position: absolute; 
+      top: 50%; 
+      left: 50%; 
+      transform: translate(-50%, -50%); 
+      color: #ffffff; 
+      font-size: 1.5rem; 
+    }
+  </style>
+  
+  <!-- 3. Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- 4. Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- 5. Google Fonts (async to prevent blocking) -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"></noscript>
+  
+  <!-- 6. Your custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+ <div id="ams-loader" class="ams-loader">
+  <div class="loader-content">
+    <div class="water-spinner">
+      <div class="ripple ripple-1"></div>
+      <div class="ripple ripple-2"></div>
+      <div class="ripple ripple-3"></div>
+      <i class="fas fa-tint spinner-icon"></i>
+    </div>
+    <div class="loader-text">
+      <h2>AMS <span class="text-cyan">WATER</span></h2>
+      <p>Loading pure refreshment...</p>
+    </div>
+  </div>
+</div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg navbar-ams">
+    <div class="container-custom">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/images/ams-logo.jpg" alt="AMS WATER Logo">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link nav-link-ams active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-ams" href="about.html">About Us</a></li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link nav-link-ams dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Our Solutions
+            </a>
+            <ul class="dropdown-menu dropdown-menu-ams fancy-dropdown">
+              <li><a class="dropdown-item" href="products.html"><i class="fas fa-box-open me-2"></i> Products</a></li>
+              <li><a class="dropdown-item" href="production.html"><i class="fas fa-industry me-2"></i> Production</a></li>
+              <li><a class="dropdown-item" href="quality.html"><i class="fas fa-shield-alt me-2"></i> Quality Assurance</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="distribution.html"><i class="fas fa-truck-fast me-2"></i> Distribution</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link nav-link-ams" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-ams" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2"><a class="nav-link nav-link-ams nav-cta" href="contact.html"><i class="fas fa-paper-plane me-1"></i> Get a Quote</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+ <section class="hero-section" id="hero">
+  <div class="hero-bg-overlay"></div>
+  <div class="hero-water-splash"></div>
+  
+  <div class="container-custom hero-content">
+    <div class="row align-items-center">
+      
+      <!-- IMAGE COLUMN -->
+      <!-- order-1: Shows first on mobile. order-lg-2: Shows on the right on big screens -->
+      <div class="col-12 col-lg-5 order-1 order-lg-2 hero-image-col text-center text-lg-end">
+        <div class="hero-bottle-wrapper">
+          <div class="hero-bottle-glow"></div>
+          <img src="assets/images/home-page1.webp" alt="AMS WATER Bottle" class="hero-bottle-img" loading="lazy" decoding="async">
+        </div>
+      </div>
+
+      <!-- TEXT COLUMN -->
+      <!-- order-2: Shows second on mobile. order-lg-1: Shows on the left on big screens -->
+      <div class="col-12 col-lg-7 order-2 order-lg-1 hero-text-col text-center text-lg-start">
+        <p class="hero-tagline">THE WATER. THE DIFFERENCE.</p>
+        <h1 class="hero-title">Pure. <span class="text-cyan">Safe.</span> Refreshing.</h1>
+        <p class="hero-subtitle">Delivering quality water through professional production, careful handling and reliable distribution.</p>
+        
+        <div class="hero-buttons">
+          <a href="products.html" class="btn-ams btn-ams-primary"><i class="fas fa-tint me-2"></i> Our Products</a>
+          <a href="contact.html" class="btn-ams btn-ams-outline"><i class="fas fa-phone me-2"></i> Get in Touch</a>
+        </div>
+        
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-number" data-count="500">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Clients Served</span>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-number" data-count="1">0</span><span class="stat-plus">M+</span>
+            <span class="stat-label">Bottles Produced</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="hero-scroll-indicator">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll Down</span>
+  </div>
+</section>
+
+  <!-- ===== ABOUT INTRO ===== -->
+  <section class="section section-about-intro" id="about-intro">
+    <div class="container-custom">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <div class="section-badge"><i class="fas fa-droplet me-2"></i> About AMS WATER</div>
+          <h2 class="section-title">Who We <span class="text-cyan">Are</span></h2>
+          <p class="section-lead">AMS WATER is a professional water production, bottling and distribution company committed to delivering pure, safe and refreshing drinking water to homes, businesses and institutions.</p>
+          <p>Our state-of-the-art production facility combines advanced filtration, reverse osmosis, ozonation and UV sterilisation technologies to ensure every bottle meets the highest quality and safety standards.</p>
+          <a href="about.html" class="btn-ams btn-ams-primary mt-3">Learn More About Us <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+        <div class="col-lg-6">
+          <div class="about-intro-image-wrapper">
+            <div class="about-intro-image-frame"></div>
+            <img src="assets/images/about-ams.webp" alt="AMS WATER Facility" class="about-intro-img" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTION OVERVIEW ===== -->
+  <section class="section section-production-overview bg-light-alt" id="production-overview">
+    <div class="container-custom">
+      <div class="section-header text-center">
+        <div class="section-badge mx-auto"><i class="fas fa-industry me-2"></i> Our Operations</div>
+        <h2 class="section-title">Production & <span class="text-cyan">Bottling</span></h2>
+        <p class="section-subtitle">From source to bottle — every step is controlled, monitored and certified.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-filter"></i></div>
+            <h4>Multi-Stage Filtration</h4>
+            <p>Advanced filtration removes impurities, sediments and contaminants for crystal-clear water.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-atom"></i></div>
+            <h4>Reverse Osmosis</h4>
+            <p>RO membranes eliminate dissolved solids, heavy metals and micro-organisms at molecular level.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+            <h4>UV & Ozonation</h4>
+            <p>UV sterilisation and ozone treatment guarantee microbiological safety without chemicals.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-bottle-water"></i></div>
+            <h4>Automated Bottling</h4>
+            <p>High-speed automated bottling and packaging lines ensure consistency and hygiene.</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-5">
+        <a href="production.html" class="btn-ams btn-ams-outline">View Full Process <i class="fas fa-arrow-right ms-2"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED PRODUCTS ===== -->
+  <section class="section section-phone-showcase" id="featured-products">
+  <div class="container-custom">
+    <div class="section-header text-center">
+      <div class="section-badge mx-auto"><i class="fas fa-play-circle me-2"></i> Watch & Choose</div>
+      <h2 class="section-title">Our <span class="text-cyan">Products</span> in Action</h2>
+      <p class="section-subtitle">Tap play. See the difference. Pick your size.</p>
+    </div>
+
+    <div class="phone-stage">
+
+  <!-- PHONE 1 (Left - Static Image) -->
+  <div class="phone-wrapper phone-left">
+    <div class="phone-frame">
+      <div class="phone-notch"><span></span></div>
+      <div class="phone-screen">
+        <!-- Changed from video to img -->
+        <img class="phone-media" src="assets/images/500bottl1.PNG" alt="AMS WATER 500ml" loading="lazy">
+        <div class="phone-overlay">
+          <span class="phone-label">500ml</span>
+        </div>
+      </div>
+      <div class="phone-side-btns">
+        <span class="btn-vol-up"></span>
+        <span class="btn-vol-down"></span>
+        <span class="btn-power"></span>
+      </div>
+    </div>
+    <div class="phone-info">
+      <h4>AMS WATER 500ml</h4>
+      <p class="phone-size">500 ml · Pack of 24</p>
+      <p class="phone-desc">Perfect on-the-go hydration. Lightweight & portable.</p>
+      <div class="phone-foot">
+        <span class="phone-price">R25<small>/pack</small></span>
+        <a href="contact.html" class="phone-cta">Enquire <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- PHONE 2 (Center - VIDEO) -->
+  <div class="phone-wrapper phone-center">
+    <div class="phone-frame">
+      <div class="phone-notch"><span></span></div>
+      <div class="phone-screen">
+        <!-- Only ONE video. preload="none" stops it from loading until scrolled to -->
+        <video class="phone-video" preload="none" muted loop playsinline poster="assets/images/home-page1.webp">
+          <source src="assets/videos/product1.5.mp4" type="video/mp4">
+        </video>
+        <div class="phone-overlay">
+          <span class="phone-label">1 Litre</span>
+          <span class="phone-badge">Most Popular</span>
+        </div>
+      </div>
+      <div class="phone-side-btns">
+        <span class="btn-vol-up"></span>
+        <span class="btn-vol-down"></span>
+        <span class="btn-power"></span>
+      </div>
+    </div>
+    <div class="phone-info">
+      <h4>AMS WATER 1 Litre</h4>
+      <p class="phone-size">1 L · Pack of 12</p>
+      <p class="phone-desc">Ideal for daily use at home, office or school.</p>
+      <div class="phone-foot">
+        <span class="phone-price">R45<small>/pack</small></span>
+        <a href="contact.html" class="phone-cta">Enquire <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- PHONE 3 (Right - Static Image) -->
+  <div class="phone-wrapper phone-right">
+    <div class="phone-frame">
+      <div class="phone-notch"><span></span></div>
+      <div class="phone-screen">
+        <!-- Changed from video to img -->
+        <img class="phone-media" src="assets/images/fiveL.png" alt="AMS WATER 5 Litre" loading="lazy">
+        <div class="phone-overlay">
+          <span class="phone-label">5 Litre</span>
+        </div>
+      </div>
+      <div class="phone-side-btns">
+        <span class="btn-vol-up"></span>
+        <span class="btn-vol-down"></span>
+        <span class="btn-power"></span>
+      </div>
+    </div>
+    <div class="phone-info">
+      <h4>AMS WATER 5 Litre</h4>
+      <p class="phone-size">5 L · Pack of 4</p>
+      <p class="phone-desc">Family-sized bottle. Pure value, pure taste.</p>
+      <div class="phone-foot">
+        <span class="phone-price">R80<small>/pack</small></span>
+        <a href="contact.html" class="phone-cta">Enquire <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+    <div class="text-center mt-5">
+      <a href="products.html" class="btn-ams btn-ams-primary">View Full Catalog <i class="fas fa-arrow-right ms-2"></i></a>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- ===== FACILITY HIGHLIGHTS ===== -->
+  <section class="section section-facility bg-dark-alt" id="facility">
+    <div class="container-custom">
+      <div class="row align-items-center">
+        <div class="col-lg-6 order-lg-2">
+          <div class="section-badge"><i class="fas fa-warehouse me-2"></i> Our Facility</div>
+          <h2 class="section-title text-white">World-Class <span class="text-cyan">Production Facility</span></h2>
+          <p class="text-white-70">Our modern production facility is equipped with the latest water treatment and bottling technology, operated by trained professionals in a hygienic, controlled environment.</p>
+          <ul class="facility-list">
+            <li><i class="fas fa-check-circle text-cyan"></i> ISO-compliant production environment</li>
+            <li><i class="fas fa-check-circle text-cyan"></i> Automated bottling and packaging lines</li>
+            <li><i class="fas fa-check-circle text-cyan"></i> In-house quality control laboratory</li>
+            <li><i class="fas fa-check-circle text-cyan"></i> Trained and uniformed staff</li>
+          </ul>
+          <a href="gallery.html" class="btn-ams btn-ams-outline mt-3">View Gallery <i class="fas fa-images ms-2"></i></a>
+        </div>
+        <div class="col-lg-6 order-lg-1">
+          <div class="facility-image-grid">
+            <img src="assets/images/500bottl.PNG" alt="Production Facility" loading="lazy">
+            <img src="assets/images/5oobotl.jpeg" alt="Bottling Line" loading="lazy">
+            <img src="assets/images/fivehundr.jpeg" alt="Quality Lab" loading="lazy">
+            <img src="assets/images/gym.jpeg" alt="Staff" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUALITY COMMITMENT ===== -->
+  <section class="section section-quality" id="quality">
+    <div class="container-custom">
+      <div class="section-header text-center">
+        <div class="section-badge mx-auto"><i class="fas fa-shield-alt me-2"></i> Quality Commitment</div>
+        <h2 class="section-title">Our Promise of <span class="text-cyan">Quality</span></h2>
+        <p class="section-subtitle">Every bottle is tested, verified and certified before it reaches you.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="quality-card">
+            <div class="quality-number">01</div>
+            <h4>Rigorous Testing</h4>
+            <p>Multi-point quality checks at every stage of production ensure consistent purity and safety.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="quality-card">
+            <div class="quality-number">02</div>
+            <h4>Hygiene Standards</h4>
+            <p>Strict hygiene protocols govern our facility, equipment and personnel at all times.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="quality-card">
+            <div class="quality-number">03</div>
+            <h4>Compliance</h4>
+            <p>We adhere to national and international water quality standards and regulations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DISTRIBUTION ===== -->
+  <section class="section section-distribution bg-light-alt" id="distribution">
+    <div class="container-custom">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <div class="distribution-image-wrapper">
+            <img src="assets/images/AMS Water Plant Delivery Truck.webp" alt="AMS WATER Delivery" loading="lazy">
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="section-badge"><i class="fas fa-truck-fast me-2"></i> Distribution</div>
+          <h2 class="section-title">Reliable <span class="text-cyan">Delivery</span> Services</h2>
+          <p class="section-lead">We deliver fresh, quality water directly to your doorstep, office or business premises — on time, every time.</p>
+          <ul class="distribution-list">
+            <li><i class="fas fa-truck text-cyan"></i> Fleet of branded delivery vehicles</li>
+            <li><i class="fas fa-clock text-cyan"></i> Scheduled and on-demand delivery</li>
+            <li><i class="fas fa-building text-cyan"></i> Bulk supply for businesses & institutions</li>
+            <li><i class="fas fa-handshake text-cyan"></i> Flexible supply agreements</li>
+          </ul>
+          <a href="distribution.html" class="btn-ams btn-ams-primary mt-3">Request a Quote <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section section-testimonials" id="testimonials">
+    <div class="container-custom">
+      <div class="section-header text-center">
+        <div class="section-badge mx-auto"><i class="fas fa-quote-left me-2"></i> Testimonials</div>
+        <h2 class="section-title">What Our <span class="text-cyan">Clients</span> Say</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="testimonial-text">"AMS WATER has been our trusted supplier for over 3 years. The quality is consistent and delivery is always on time."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"><i class="fas fa-user"></i></div>
+              <div>
+                <h5>John M.</h5>
+                <span>Office Manager</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="testimonial-text">"Clean, refreshing water at a fair price. The 5L bottles are perfect for our family. Highly recommended!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"><i class="fas fa-user"></i></div>
+              <div>
+                <h5>Sarah K.</h5>
+                <span>Home Customer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="testimonial-text">"Professional service from start to finish. The bulk supply agreement works perfectly for our restaurant chain."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"><i class="fas fa-user"></i></div>
+              <div>
+                <h5>David R.</h5>
+                <span>Restaurant Owner</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="section section-cta">
+    <div class="container-custom">
+      <div class="cta-box">
+        <div class="row align-items-center">
+          <div class="col-lg-8">
+            <h2 class="cta-title">Ready to Order <span class="text-cyan">AMS WATER</span>?</h2>
+            <p class="cta-subtitle">Get in touch today for product enquiries, bulk orders or delivery arrangements.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="contact.html" class="btn-ams btn-ams-primary btn-lg"><i class="fas fa-paper-plane me-2"></i> Contact Us</a>
+            <a href="https://wa.me/1234567890" target="_blank" class="btn-ams btn-ams-whatsapp btn-lg ms-2"><i class="fab fa-whatsapp me-2"></i> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+    <!-- ===== AMS LUMINA CHATBOX ===== -->
+  <div class="ams-lumina-chat">
+    <button class="chat-toggle-btn" id="chatToggle" aria-label="Open Chat">
+      <i class="fas fa-robot"></i>
+    </button>
+    
+    <div class="chat-window" id="chatWindow">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="chat-avatar"><i class="fas fa-robot"></i></div>
+          <div>
+            <h5>AMS Lumina</h5>
+            <span class="chat-status"><span class="status-dot"></span> Online</span>
+          </div>
+        </div>
+        <button class="chat-close-btn" id="chatClose" aria-label="Close Chat"><i class="fas fa-times"></i></button>
+      </div>
+      
+      <div class="chat-messages" id="chatMessages">
+        <div class="chat-msg bot">
+          Hello! I am <strong>AMS Lumina</strong>, your AI assistant. How can I help you with AMS WATER today?
+        </div>
+      </div>
+      
+      <div class="chat-input-area">
+        <input type="text" id="chatInput" placeholder="Type your message..." autocomplete="off">
+        <button id="chatSend" aria-label="Send Message"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chat widget -->
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+  <div class="container-custom">
+    <div class="row g-4">
+      
+      <!-- Brand Column -->
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-brand">
+          <!-- Added performance attributes and a wrapper for perfect presentation -->
+          <div class="footer-logo-wrapper">
+            <img src="assets/images/ams-logo11.png" alt="AMS WATER Logo" class="footer-logo" loading="lazy" decoding="async">
+          </div>
+          <p class="footer-tagline">Pure. Safe. Refreshing.<br>Professional water production & distribution.</p>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/1234567890" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links Column -->
+      <div class="col-lg-2 col-md-6 col-6">
+        <h5 class="footer-heading">Quick Links</h5>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+
+      <!-- Solutions Column -->
+      <div class="col-lg-3 col-md-6 col-6">
+        <h5 class="footer-heading">Solutions</h5>
+        <ul class="footer-links">
+          <li><a href="production.html">Production</a></li>
+          <li><a href="quality.html">Quality Assurance</a></li>
+          <li><a href="distribution.html">Distribution</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Column -->
+      <div class="col-lg-3 col-md-6">
+        <h5 class="footer-heading">Contact Us</h5>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i> <span>123 Water Street, City, Country</span></li>
+          <li><i class="fas fa-phone"></i> <span>+1 234 567 890</span></li>
+          <li><i class="fas fa-envelope"></i> <span>info@amswater.com</span></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p>&copy; 2026 <strong>AMS WATER</strong>. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <p class="footer-legal">Designed with <i class="fas fa-heart text-cyan"></i> for purity.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <!-- WhatsApp Float Button -->
+
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- Bootstrap JS -->
+   
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/main.js?v=2"></script>
+  <script>
+  (function() {
+    window.addEventListener('load', function() {
+      setTimeout(function() {
+        var loader = document.getElementById('ams-loader');
+        if (loader) {
+          loader.classList.add('is-hidden');
+          setTimeout(function() { loader.remove(); }, 600);
+        }
+      }, 100);
+    });
+  })();
+</script>
+</body>
+</html>
